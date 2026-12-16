@@ -1,0 +1,172 @@
+{
+  "detected_at": {
+    "utc": "2026-12-16T09:52:10.698427+00:00",
+    "kst": "2026-12-16T18:52:10.698427+09:00",
+    "et": "2026-12-16T04:52:10.698427-05:00"
+  },
+  "source": "index",
+  "symbol": "^IXIC",
+  "period_requested": "7d",
+  "versions": {
+    "yfinance": "1.5.1",
+    "pandas": "3.0.3"
+  },
+  "github": {
+    "run_id": "49768458089",
+    "run_number": "177",
+    "run_attempt": "1",
+    "event_name": "schedule",
+    "workflow": "Daily Stock Report"
+  },
+  "nan_summary": {
+    "row_count": 7,
+    "columns_with_nan": [
+      "Open",
+      "High",
+      "Low",
+      "Close"
+    ],
+    "nan_row_dates": [
+      "2026-12-15T00:00:00-05:00"
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-12-07T00:00:00-05:00",
+      "Open": 23920.16015625,
+      "High": 23971.640625,
+      "Low": 23720.2890625,
+      "Close": 23826.0390625,
+      "Volume": 8941870000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-08T00:00:00-05:00",
+      "Open": 23899.26953125,
+      "High": 24086.849609375,
+      "Low": 23804.599609375,
+      "Close": 24026.109375,
+      "Volume": 8747100000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-09T00:00:00-05:00",
+      "Open": 23920.439453125,
+      "High": 24159.4296875,
+      "Low": 23674.98046875,
+      "Close": 24063.380859375,
+      "Volume": 9044900000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-10T00:00:00-05:00",
+      "Open": 23872.01953125,
+      "High": 24194.919921875,
+      "Low": 23303.2890625,
+      "Close": 23334.33984375,
+      "Volume": 9375210000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-11T00:00:00-05:00",
+      "Open": 23358.509765625,
+      "High": 23717.380859375,
+      "Low": 23278.0703125,
+      "Close": 23587.9609375,
+      "Volume": 10774480000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-14T00:00:00-05:00",
+      "Open": 23623.19921875,
+      "High": 23914.220703125,
+      "Low": 23305.5,
+      "Close": 23308.75,
+      "Volume": 8671120000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-15T00:00:00-05:00",
+      "Open": null,
+      "High": null,
+      "Low": null,
+      "Close": null,
+      "Volume": 8690359000,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    }
+  ],
+  "history_metadata": {
+    "currency": "USD",
+    "symbol": "^IXIC",
+    "exchangeName": "NIM",
+    "isCMEFuture": false,
+    "fullExchangeName": "Nasdaq GIDS",
+    "instrumentType": "INDEX",
+    "firstTradeDate": 34612200,
+    "regularMarketTime": 1797372959,
+    "hasPrePostMarketData": false,
+    "gmtoffset": -18000,
+    "timezone": "EST",
+    "exchangeTimezoneName": "America/New_York",
+    "regularMarketPrice": 23106.428,
+    "regularMarketChangePercent": -0.868,
+    "fulldayPrice": 23106.428,
+    "fulldayChange": -202.322,
+    "fulldayChangePercent": -0.868,
+    "fiftyTwoWeekHigh": 27722.75,
+    "fiftyTwoWeekLow": 20690.25,
+    "regularMarketDayHigh": 23543.523,
+    "regularMarketDayLow": 23104.197,
+    "regularMarketVolume": 8690359000,
+    "longName": "NASDAQ Composite",
+    "shortName": "NASDAQ Composite",
+    "chartPreviousClose": 24026.11,
+    "previousClose": 23308.75,
+    "scale": 3,
+    "priceHint": 2,
+    "currentTradingPeriod": {
+      "pre": {
+        "timezone": "EST",
+        "start": 1797411600,
+        "end": 1797431400,
+        "gmtoffset": -18000
+      },
+      "regular": {
+        "timezone": "EST",
+        "start": 1797431400,
+        "end": 1797454800,
+        "gmtoffset": -18000
+      },
+      "post": {
+        "timezone": "EST",
+        "start": 1797454800,
+        "end": 1797469200,
+        "gmtoffset": -18000
+      }
+    },
+    "tradingPeriods": "                                              start                       end\nDate                                                                         \n2026-12-09 00:00:00-05:00 2026-12-09 09:30:00-05:00 2026-12-09 16:00:00-05:00\n2026-12-10 00:00:00-05:00 2026-12-10 09:30:00-05:00 2026-12-10 16:00:00-05:00\n2026-12-11 00:00:00-05:00 2026-12-11 09:30:00-05:00 2026-12-11 16:00:00-05:00\n2026-12-14 00:00:00-05:00 2026-12-14 09:30:00-05:00 2026-12-14 16:00:00-05:00\n2026-12-15 00:00:00-05:00 2026-12-15 09:30:00-05:00 2026-12-15 16:00:00-05:00",
+    "dataGranularity": "1h",
+    "range": "5d",
+    "validRanges": [
+      "1d",
+      "5d",
+      "1mo",
+      "3mo",
+      "6mo",
+      "1y",
+      "2y",
+      "5y",
+      "10y",
+      "ytd",
+      "max"
+    ],
+    "YF repair?": false
+  }
+}

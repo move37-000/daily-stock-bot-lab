@@ -1,0 +1,156 @@
+{
+  "detected_at": {
+    "utc": "2026-12-16T09:52:09.812956+00:00",
+    "kst": "2026-12-16T18:52:09.812956+09:00",
+    "et": "2026-12-16T04:52:09.812956-05:00"
+  },
+  "source": "stock",
+  "symbol": "NVDA",
+  "period_requested": "5d",
+  "versions": {
+    "yfinance": "1.5.1",
+    "pandas": "3.0.3"
+  },
+  "github": {
+    "run_id": "49768458089",
+    "run_number": "177",
+    "run_attempt": "1",
+    "event_name": "schedule",
+    "workflow": "Daily Stock Report"
+  },
+  "nan_summary": {
+    "row_count": 5,
+    "columns_with_nan": [
+      "Open",
+      "High",
+      "Low",
+      "Close"
+    ],
+    "nan_row_dates": [
+      "2026-12-15T00:00:00-05:00"
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-12-09T00:00:00-05:00",
+      "Open": 129.9600067138672,
+      "High": 134.38999938964844,
+      "Low": 128.75999450683594,
+      "Close": 132.82000732421875,
+      "Volume": 274179900,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-10T00:00:00-05:00",
+      "Open": 130.74000549316406,
+      "High": 132.88999938964844,
+      "Low": 125.08000183105469,
+      "Close": 125.56999969482422,
+      "Volume": 269026700,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-11T00:00:00-05:00",
+      "Open": 125.3499984741211,
+      "High": 128.9199981689453,
+      "Low": 123.87999725341797,
+      "Close": 127.52999877929688,
+      "Volume": 273610100,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-14T00:00:00-05:00",
+      "Open": 127.30999755859375,
+      "High": 129.6699981689453,
+      "Low": 123.54000091552734,
+      "Close": 123.62000274658203,
+      "Volume": 213261600,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    },
+    {
+      "date": "2026-12-15T00:00:00-05:00",
+      "Open": null,
+      "High": null,
+      "Low": null,
+      "Close": null,
+      "Volume": 296020776,
+      "Dividends": 0.0,
+      "Stock Splits": 0.0
+    }
+  ],
+  "history_metadata": {
+    "currency": "USD",
+    "symbol": "NVDA",
+    "exchangeName": "NMS",
+    "isCMEFuture": false,
+    "fullExchangeName": "NasdaqGS",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 917015400,
+    "regularMarketTime": 1797368400,
+    "hasPrePostMarketData": true,
+    "gmtoffset": -18000,
+    "timezone": "EST",
+    "exchangeTimezoneName": "America/New_York",
+    "regularMarketPrice": 119.22,
+    "regularMarketChangePercent": -3.559,
+    "fulldayPrice": 121.35,
+    "fulldayChange": 2.13,
+    "fulldayChangePercent": 1.787,
+    "fiftyTwoWeekHigh": 243.37,
+    "fiftyTwoWeekLow": 119.11,
+    "regularMarketDayHigh": 123.565,
+    "regularMarketDayLow": 119.11,
+    "regularMarketVolume": 296020776,
+    "longName": "NVIDIA Corporation",
+    "shortName": "NVIDIA Corporation",
+    "chartPreviousClose": 132.82,
+    "previousClose": 123.62,
+    "scale": 3,
+    "priceHint": 2,
+    "currentTradingPeriod": {
+      "pre": {
+        "timezone": "EST",
+        "start": 1797411600,
+        "end": 1797431400,
+        "gmtoffset": -18000
+      },
+      "regular": {
+        "timezone": "EST",
+        "start": 1797431400,
+        "end": 1797454800,
+        "gmtoffset": -18000
+      },
+      "post": {
+        "timezone": "EST",
+        "start": 1797454800,
+        "end": 1797469200,
+        "gmtoffset": -18000
+      }
+    },
+    "tradingPeriods": "                                          pre_start  ...                  post_end\nDate                                                 ...                          \n2026-12-10 00:00:00-05:00 2026-12-10 04:00:00-05:00  ... 2026-12-10 20:00:00-05:00\n2026-12-11 00:00:00-05:00 2026-12-11 04:00:00-05:00  ... 2026-12-11 20:00:00-05:00\n2026-12-14 00:00:00-05:00 2026-12-14 04:00:00-05:00  ... 2026-12-14 20:00:00-05:00\n2026-12-15 00:00:00-05:00 2026-12-15 04:00:00-05:00  ... 2026-12-15 20:00:00-05:00\n2026-12-16 00:00:00-05:00 2026-12-16 04:00:00-05:00  ... 2026-12-16 20:00:00-05:00\n\n[5 rows x 6 columns]",
+    "dataGranularity": "1h",
+    "range": "5d",
+    "validRanges": [
+      "1d",
+      "5d",
+      "1mo",
+      "3mo",
+      "6mo",
+      "1y",
+      "2y",
+      "5y",
+      "10y",
+      "ytd",
+      "max"
+    ],
+    "YF repair?": false,
+    "lastTrade": {
+      "Price": 121.35,
+      "Time": "2026-12-16 04:52:07-05:00"
+    }
+  }
+}
